@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magali S. Laguerre - Portfolio</title>
+  <style>
+    /* Reset & Basics */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* Navigation */
+    nav {
+      background: #0a2540;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      color: #fff;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover { color: #ffcc00; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #0a2540, #133b5c);
+      color: #fff;
+      text-align: center;
+      padding: 6rem 2rem;
+    }
+    .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+    .btn {
+      background: #ffcc00;
+      color: #0a2540;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #ffd633; }
+
+    /* Sections */
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #0a2540;
+    }
+
+    /* About */
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.2rem;
+      text-align: center;
+    }
+    .skill-card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .skill-card:hover { transform: translateY(-5px); }
+
+    /* Experience */
+    .experience-item {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .experience-item h3 { color: #133b5c; }
+    .experience-item span {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .project-card:hover { transform: scale(1.03); }
+    .project-card img { width: 100%; height: 150px; object-fit: cover; }
+    .project-card .content { padding: 1rem; }
+    .project-card h3 { margin-bottom: 0.5rem; color: #0a2540; }
+
+    /* Contact */
+    .contact p { text-align: center; margin-bottom: 1rem; }
+    .contact a {
+      color: #0a2540;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: #0a2540;
+      color: #fff;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Magali S. Laguerre</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Magali S. Laguerre</h1>
+    <p>Public Health Professional • Poet • Researcher • Educator</p>
+    <a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a multilingual Public Health professional with over 20 years of experience in HIV education, 
+      community outreach, women’s health, and wellness programs. My background includes health education, 
+      international conference coordination, and AI applications in healthcare. I am also passionate about poetry, 
+      theosophy, and raising awareness through creative and educational initiatives.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">Generative AI & ChatGPT Expertise</div>
+      <div class="skill-card">Multilingual: English, French, Spanish</div>
+      <div class="skill-card">Public Health Education</div>
+      <div class="skill-card">Community Outreach</div>
+      <div class="skill-card">Conference Coordination</div>
+      <div class="skill-card">Microsoft Office Suite</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience-item">
+      <h3>Executive Assistant, George Mason University</h3>
+      <span>Mar 2022 – Sep 2022</span>
+      <p>Coordinated and operated the new Ombudsman Office, providing administrative and logistical support.</p>
+    </div>
+    <div class="experience-item">
+      <h3>Program Assistant, The World Bank Group</h3>
+      <span>2015 – 2023</span>
+      <p>Managed international conferences, contracts, surveys, and provided high-level administrative support.</p>
+    </div>
+    <div class="experience-item">
+      <h3>Program Assistant, Small Enterprise Assistance Fund</h3>
+      <span>2014 – 2015</span>
+      <p>Organized business plan competitions and coordinated African Women’s Entrepreneur Program initiatives.</p>
+    </div>
+    <div class="experience-item">
+      <h3>Program Assistant, World Bank Group Health Division</h3>
+      <span>2006 – 2014</span>
+      <p>Supported health and reproductive health services with reports, presentations, and database management.</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x150" alt="Project Image">
+        <div class="content">
+          <h3>Poetry Collection</h3>
+          <p>A published book of poetry reflecting personal experience, nature, and awareness.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x150" alt="Project Image">
+        <div class="content">
+          <h3>Health Education Workshops</h3>
+          <p>Developed and delivered community health workshops on HIV, women’s health, and wellness.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x150" alt="Project Image">
+        <div class="content">
+          <h3>AI in Public Health</h3>
+          <p>Exploring generative AI to improve efficiency in public health education and outreach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:LaguerreMagali@gmail.com">LaguerreMagali@gmail.com</a></p>
+    <p>Phone: <a href="tel:+17038996559">(703) 899-6559</a> | <a href="tel:+15717224903">(571) 722-4903</a></p>
+    <p>Location: Falls Church, VA</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Magali S. Laguerre. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+✨ Features:
+
+Hero section with your name + tagline + resume download button.
+
+About Me tells your story professionally.
+
+Skills grid with hover effects.
+
+Experience cards showing work history.
+
+Projects section with placeholder cards.
+
+Contact section with clickable email/phone links.
+
+Responsive design (adapts to mobile).
+
+Professional navy + gold color scheme with subtle hover animations.
+
+👉 Next step: When you’re on your laptop, I’ll guide you through:
+
+Uploading this index.html into your GitHub repo.
+
+Uploading your resume.pdf file.
+
+Enabling GitHub Pages so it becomes live as a website.
+
+Would you like me to also prepare a matching CSS file (separate from the HTML) for easier editing later, or do you prefer keeping it all-in-one (like above) for now?
+
+
+
+
+
+
+
+Ask ChatGPT
+You said:
+I see HTML no index
+
+
+ChatGPT said:
+
+Thought for 16s
+Magali Portfolio — Index
+· html
+Copy
+
+Edit
+Download
+
+Preview
+        <article class="xp-item">
+          <h3>Program Assistant — World Bank Group Health, Nutrition Division</h3>
+          <div class="xp-meta">May 2006 – Sep 2014 • Washington, DC</div>
+          <p>Drafted and edited reports, presentations, and templates; supported cluster leadership and maintained client databases.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <div class="thumb">Poetry Collection</div>
+          <div class="card-body">
+            <h4>Published Poetry Book</h4>
+            <p>A collection inspired by nature, experience, and awareness. (Add link or sample excerpt.)</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">Workshops</div>
+          <div class="card-body">
+            <h4>Health Education Workshops</h4>
+            <p>Designed and delivered community sessions on HIV, women’s health, vaccination, and wellness.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">AI & Health</div>
+          <div class="card-body">
+            <h4>Generative AI in Public Health</h4>
+            <p>Explorations and demos using AI to streamline educational content and outreach workflows.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="row">
+        <div>Email: <a href="mailto:LaguerreMagali@gmail.com">LaguerreMagali@gmail.com</a> • <a href="mailto:olivemag@hotmail.com">olivemag@hotmail.com</a></div>
+        <div>Phone: <a href="tel:+17038996559">(703) 899-6559</a> • <a href="tel:+15717224903">(571) 722-4903</a></div>
+        <div>Location: Falls Church, VA</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <small>© 2025 Magali S. Laguerre. All rights reserved.</small>
+  </footer>
+</body>
+</html>
